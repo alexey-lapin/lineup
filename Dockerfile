@@ -18,7 +18,7 @@ COPY --from=web /src/web/dist ./web/dist
 RUN cargo build --release --locked -p lineup && cp target/release/lineup /lineup && rm -rf target
 
 # ---- runtime ---------------------------------------------------------------
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates tzdata \
     && adduser -D -H -u 10001 lineup \
     && mkdir -p /data && chown lineup /data
