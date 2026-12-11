@@ -2,7 +2,7 @@
   "name": "lineup-web",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.28.0",
   "scripts": {
     "dev": "vite",
     "gen:api": "openapi-typescript src/api/openapi.json -o src/api/schema.d.ts",
@@ -12,7 +12,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@iconify/vue": "5.0.5",
+    "@iconify/vue": "5.0.6",
     "@nuxt/ui": "^4.12.0",
     "@pinia/colada": "^1.4.9",
     "openapi-fetch": "^0.17.0",
