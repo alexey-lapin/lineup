@@ -14,7 +14,7 @@
   "dependencies": {
     "@iconify/vue": "5.0.5",
     "@nuxt/ui": "^4.12.0",
-    "@pinia/colada": "^1.4.9",
+    "@pinia/colada": "^2.0.0",
     "openapi-fetch": "^0.17.0",
     "pinia": "^4.1.0",
     "tailwindcss": "^4.3.4",
