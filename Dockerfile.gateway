@@ -2,7 +2,7 @@
 # Build: docker build -f Dockerfile.gateway -t lineup-gateway .
 
 # ---- gateway ---------------------------------------------------------------
-FROM rust:1.100-alpine AS rust
+FROM rust:1.101-alpine AS rust
 RUN apk add --no-cache musl-dev build-base
 WORKDIR /src
 COPY Cargo.toml Cargo.lock rustfmt.toml ./
